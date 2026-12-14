@@ -13,8 +13,10 @@ button{flex:1;font:inherit;font-size:22px;font-weight:700;border:0;border-radius
 #prev{background:#e4ddd2;color:#1c1c1e;flex:0 0 32%}
 #next{background:#1c1c1e;color:#fff}
 button:disabled{opacity:.35}
+#love{position:fixed;top:calc(10px + env(safe-area-inset-top));right:14px;z-index:9;background:#fff;color:#d6336c;font-size:17px;font-weight:700;padding:7px 14px;border-radius:20px;box-shadow:0 4px 12px rgba(214,51,108,.18)}
 #c{font-size:18px;font-weight:600;min-width:56px;text-align:center;color:#6e6a64}
 </style></head><body>
+<div id="love">Pudu'm ❤️</div>
 <main><img id="im" alt="Adım"></main>
 <nav><button id="prev">‹ Geri</button><span id="c"></span><button id="next">Tamam, sonraki ›</button></nav>
 <script>
