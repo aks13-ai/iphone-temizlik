@@ -20,7 +20,7 @@ button:disabled{opacity:.35}
 <main><img id="im" alt="Adım"></main>
 <nav><button id="prev">‹ Geri</button><span id="c"></span><button id="next">Tamam, sonraki ›</button></nav>
 <script>
-const N=7;let i=+(location.hash.slice(1)||0);
+const N=10;let i=+(location.hash.slice(1)||0);
 const im=document.getElementById('im'),p=document.getElementById('prev'),n=document.getElementById('next'),c=document.getElementById('c');
 for(let k=0;k<N;k++){new Image().src=`adim-${k}.png`}
 function show(){i=Math.max(0,Math.min(N-1,i));im.src=`adim-${i}.png`;p.disabled=i==0;n.textContent=i==0?'Başlayalım ›':i==N-1?'Bitti ✓':'Tamam, sonraki ›';n.disabled=false;c.textContent=`${i+1}/${N}`;history.replaceState(null,'','#'+i)}
